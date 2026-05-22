@@ -1,0 +1,37 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "maprizmamx",
+          "appId": "1:1018968666692:android:4e48578e66429093484211",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "maprizmamx",
+          "configurations": {
+            "android": "1:1018968666692:android:4e48578e66429093484211",
+            "ios": "1:1018968666692:ios:f8f04c63163fbcc8484211",
+            "web": "1:1018968666692:web:276d8369a560ad60484211"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

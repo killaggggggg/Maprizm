@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1018968666692",
+    "project_id": "maprizmamx",
+    "storage_bucket": "maprizmamx.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1018968666692:android:4e48578e66429093484211",
+        "android_client_info": {
+          "package_name": "com.antimatrix.maprizm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTzWo2e5M-3HgAxa4UzfvMFLqVaTmYrlk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
